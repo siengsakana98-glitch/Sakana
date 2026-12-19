@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --color_style:red;
+            --color_stylespan:blue;
+        }
+        h1{
+            color: var(--color_style);
+        }
+        p{
+            color: var(--color_style);
+        }
+        span{
+            color: var(--color_stylespan);
+        }
+        div{
+            --color_local:rgb(211, 55, 185);
+        }
+        h2{
+            color:var(--color_local)
+        }
+        #idspan{
+            color: var(--color_local);
+        }
+        #spanoutsidediv{
+            color: var(--color_local);
+        }
+    </style>
+</head>
+<body>
+    <h1>Letter for H1</h1>
+    <hr>
+    <p>The letter in paragraph</p>
+    <hr>
+    <span>The letter in span</span>
+    <span id="spanoutsidediv">The second letter of span</span>
+    <div>
+        <h2>Text apply local varriable</h2>
+        <span id="idspan">hello here is span</span>
+    </div>
+</body>
+</html>
